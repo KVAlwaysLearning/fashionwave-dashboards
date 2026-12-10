@@ -1,0 +1,128 @@
+CampaignID,CampaignName,StartDate,EndDate,Channel,Spend,LeadsGenerated,Conversions,RevenueGenerated,Clicks,Impressions
+GU-C001,Year-End Sale | Full Range | Micro influencer,2025-12-02,2025-12-08,Influencer,76091.12,861,168,251775.87,6531,471751
+GU-C002,Year-End Sale | Full Range | Micro influencer,2025-12-05,2025-12-15,Influencer,85150.99,922,118,197675.51,6506,430235
+GU-C003,Year-End Sale | Sunscreen SPF 50 | Newsletter,2025-12-09,2025-12-09,Email,20580.83,627,138,196787.5,2995,94285
+GU-C004,Year-End Sale | Full Range | College fest sampling,2025-12-13,2025-12-15,Event,193984.02,5716,183,161928.3,,
+GU-C005,Year-End Sale | Full Range | Micro influencer,2025-12-16,2025-12-23,Influencer,71028.38,1287,218,325067.02,8053,518746
+GU-C006,Year-End Sale | Vitamin C Serum | Newsletter,2025-12-19,2025-12-19,Email,23439.98,427,113,181974.89,,86776
+GU-C007,Year-End Sale | Hydrating Moisturiser | Win-back email,2025-12-22,2025-12-22,Email,29730.12,530,173,239433.31,2945,129717
+GU-C008,Year-End Sale | Vitamin C Serum | Retargeting ads,2025-12-25,2026-01-12,Social Media,26689.05,376,97,139870.3,2322,106222
+GU-C009,Year-End Sale | Sunscreen SPF 50 | Micro influencer,2025-12-31,2026-01-20,Influencer,45611.39,566,91,158428.23,3687,278118
+GU-C010,New Year Skin Reset | Sunscreen SPF 50 | Prospecting ads,2026-01-01,2026-01-26,Social Media,192930.51,1020,98,151918.9,10045,1017725
+GU-C011,New Year Skin Reset | Hydrating Moisturiser | Newsletter,2026-01-01,2026-01-02,Email,34508.35,988,226,299701.05,5165,186393
+GU-C012,New Year Skin Reset | Hydrating Moisturiser | Win-back email,2026-01-02,2026-01-04,Email,19800.23,271,71,80167.14,1440,60506
+GU-C013,New Year Skin Reset | Vitamin C Serum | Prospecting ads,2026-01-02,2026-01-22,Social Media,182286.75,1491,160,252074.45,12878,1188583
+GU-C014,New Year Skin Reset | Hydrating Moisturiser | Newsletter,2026-01-09,2026-01-10,Email,20795.96,528,134,154675.53,2309,78741
+GU-C015,New Year Skin Reset | Vitamin C Serum | Newsletter,2026-01-10,2026-01-11,Email,22514.04,379,97,133040.73,1878,83920
+GU-C016,New Year Skin Reset | Sunscreen SPF 50 | Macro influencer,2026-01-12,2026-01-30,Influencer,599016.78,9339,230,393004.78,44862,5667550
+GU-C017,New Year Skin Reset | Hydrating Moisturiser | Giveaway contest,2026-01-15,2026-01-24,Social Media,52574.48,3952,68,60855.0,13021,407930
+GU-C018,New Year Skin Reset | Matte Lip Tint | Prospecting ads,2026-01-19,2026-02-09,Social Media,46694.69,519,52,86222.78,4702,319625
+GU-C019,New Year Skin Reset | Full Range | Micro influencer,2026-01-19,2026-01-30,Influencer,77074.0,1709,268,350948.11,11679,549154
+GU-C020,New Year Skin Reset | Vitamin C Serum | Giveaway contest,2026-01-19,2026-02-01,Social Media,34542.38,2208,47,56083.08,9459,277719
+GU-C021,New Year Skin Reset | Vitamin C Serum | Retargeting ads,2026-01-22,2026-02-06,Social Media,25068.2,691,117,170528.2,5106,154134
+GU-C022,New Year Skin Reset | Hydrating Moisturiser | Prospecting ads,2026-01-23,2026-02-21,Social Media,167889.42,2777,349,505790.09,26423,1422303
+GU-C023,New Year Skin Reset | Sunscreen SPF 50 | Skin-care workshop,2026-01-24,2026-01-24,Event,94421.71,341,98,187118.22,,
+GU-C024,New Year Skin Reset | Hydrating Moisturiser | Skin-care workshop,2026-01-24,2026-01-24,Event,96482.22,472,160,356642.5,,
+GU-C025,Valentine Glow | Matte Lip Tint | Newsletter,2026-02-05,2026-02-07,Email,26892.63,985,317,411616.16,4033,148215
+GU-C026,Valentine Glow | Hydrating Moisturiser | Win-back email,2026-02-06,2026-02-06,Email,12892.85,164,59,82728.99,875,43728
+GU-C027,Valentine Glow | Sunscreen SPF 50 | Retargeting ads,2026-02-07,2026-02-25,Social Media,25211.12,421,65,84975.48,2852,120733
+GU-C028,Valentine Glow | Hydrating Moisturiser | Giveaway contest,2026-02-10,2026-02-22,Social Media,64277.72,3843,61,65832.85,13997,556787
+GU-C029,Valentine Glow | Sunscreen SPF 50 | Prospecting ads,2026-02-10,2026-03-11,Social Media,102797.76,769,69,97665.62,8128,633531
+GU-C030,Valentine Glow | Matte Lip Tint | Macro influencer,2026-02-17,2026-03-03,Influencer,1081053.36,15915,913,1399588.2,74603,12008157
+GU-C031,Valentine Glow | Vitamin C Serum | Newsletter,2026-02-21,2026-02-23,Email,24848.91,519,116,151577.21,2207,82268
+GU-C032,Valentine Glow | Full Range | Giveaway contest,2026-02-22,2026-02-28,Social Media,90419.1,7910,194,222976.78,25668,801083
+GU-C033,Valentine Glow | Vitamin C Serum | Prospecting ads,2026-02-24,2026-03-19,Social Media,57698.29,441,54,83681.72,5253,398234
+GU-C034,Valentine Glow | Full Range | Micro influencer,2026-02-26,2026-03-08,Influencer,54271.23,1084,182,282982.61,,391891
+GU-C035,Holi Skin Shield | Full Range | Micro influencer,2026-03-02,2026-03-17,Influencer,31554.61,848,118,190114.47,4408,
+GU-C036,Holi Skin Shield | Matte Lip Tint | Prospecting ads,2026-03-04,2026-03-29,Social Media,91137.65,683,68,91540.3,6182,542120
+GU-C037,Holi Skin Shield | Sunscreen SPF 50 | Retargeting ads,2026-03-11,2026-03-17,Social Media,46464.11,1006,183,230555.74,6336,243652
+GU-C038,Holi Skin Shield | Full Range | Newsletter,2026-03-14,2026-03-14,Email,23424.8,673,231,357074.31,3038,120395
+GU-C039,Holi Skin Shield | Matte Lip Tint | Newsletter,2026-03-24,2026-03-24,Email,38286.02,534,121,162245.8,2951,168802
+GU-C040,Holi Skin Shield | Matte Lip Tint | Win-back email,2026-03-28,2026-03-28,Email,14520.18,191,55,69275.21,1051,45718
+GU-C041,Holi Skin Shield | Sunscreen SPF 50 | Retargeting ads,2026-03-30,2026-04-14,Social Media,23284.1,286,84,148617.32,2250,
+GU-C042,Summer SPF | Vitamin C Serum | Newsletter,2026-04-04,2026-04-04,Email,23397.76,388,105,139112.31,1944,86497
+GU-C043,Summer SPF | Full Range | College fest sampling,2026-04-14,2026-04-14,Event,115398.61,3070,106,98200.81,,
+GU-C044,Summer SPF | Sunscreen SPF 50 | Macro influencer,2026-04-18,2026-04-26,Influencer,391271.09,6766,359,528021.98,33078,3808265
+GU-C045,Summer SPF | Sunscreen SPF 50 | College fest sampling,2026-04-19,2026-04-20,Event,92958.45,2209,91,92022.19,,
+GU-C046,Summer SPF | Matte Lip Tint | Giveaway contest,2026-04-24,2026-05-03,Social Media,78139.37,3479,49,55608.24,15083,603441
+GU-C047,Summer SPF | Sunscreen SPF 50 | Prospecting ads,2026-04-25,2026-05-10,Social Media,94573.63,595,119,203199.12,6579,621928
+GU-C048,Summer SPF | Sunscreen SPF 50 | Newsletter,2026-04-27,2026-04-29,Email,34640.92,654,207,268524.87,3348,136510
+GU-C049,Summer SPF | Vitamin C Serum | Win-back email,2026-05-01,2026-05-02,Email,26575.04,338,99,154315.95,1989,114856
+GU-C050,Summer SPF | Vitamin C Serum | Win-back email,2026-05-03,2026-05-05,Email,29323.03,468,148,274568.9,2489,122345
+GU-C051,Summer SPF | Matte Lip Tint | Retargeting ads,2026-05-03,2026-05-16,Social Media,20582.46,225,48,70838.28,1942,85719
+GU-C052,Summer SPF | Sunscreen SPF 50 | Giveaway contest,2026-05-03,2026-05-11,Social Media,39694.21,2400,45,44553.15,9672,338690
+GU-C053,Summer SPF | Hydrating Moisturiser | Skin-care workshop,2026-05-05,2026-05-05,Event,55979.46,211,74,166473.25,,
+GU-C054,Summer SPF | Matte Lip Tint | Micro influencer,2026-05-10,2026-05-18,Influencer,34116.53,516,68,118210.06,,242122
+GU-C055,Summer SPF | Vitamin C Serum | Win-back email,2026-05-19,2026-05-19,Email,17744.48,261,74,100531.38,1334,68979
+GU-C056,Summer SPF | Matte Lip Tint | Micro influencer,2026-05-19,2026-06-02,Influencer,25487.14,215,39,57636.25,1742,140193
+GU-C057,Summer SPF | Vitamin C Serum | Retargeting ads,2026-05-27,2026-06-09,Social Media,20453.66,303,74,110460.54,2587,93987
+GU-C058,Summer SPF | Hydrating Moisturiser | Macro influencer,2026-05-30,2026-06-16,Influencer,1176184.79,16137,708,1367195.81,86479,10005739
+GU-C059,Monsoon Care | Hydrating Moisturiser | Prospecting ads,2026-06-01,2026-06-12,Social Media,78917.03,797,94,138015.94,7535,530298
+GU-C060,Monsoon Care | Sunscreen SPF 50 | Mall pop-up,2026-06-03,2026-06-04,Event,187330.6,1410,132,217969.86,,
+GU-C061,Monsoon Care | Hydrating Moisturiser | Micro influencer,2026-06-05,2026-06-16,Influencer,79398.87,1240,161,238283.17,8440,567532
+GU-C062,Monsoon Care | Vitamin C Serum | College fest sampling,2026-06-06,2026-06-07,Event,246774.71,3172,87,65904.14,,
+GU-C063,Monsoon Care | Vitamin C Serum | Retargeting ads,2026-06-07,2026-06-16,Social Media,66446.42,1288,274,425280.42,8975,428003
+GU-C064,Monsoon Care | Hydrating Moisturiser | Skin-care workshop,2026-06-07,2026-06-07,Event,50101.17,185,43,87833.09,,
+GU-C065,Monsoon Care | Hydrating Moisturiser | Win-back email,2026-06-08,2026-06-10,Email,23006.97,321,65,89997.36,1915,92552
+GU-C066,Monsoon Care | Vitamin C Serum | Retargeting ads,2026-06-10,2026-06-16,Social Media,26491.05,566,78,121188.79,3708,127423
+GU-C067,Monsoon Care | Hydrating Moisturiser | Micro influencer,2026-06-11,2026-06-28,Influencer,61360.86,858,117,208283.43,6829,479321
+GU-C068,Monsoon Care | Sunscreen SPF 50 | Prospecting ads,2026-06-11,2026-06-29,Social Media,73442.78,607,75,121899.46,5345,454944
+GU-C069,Monsoon Care | Hydrating Moisturiser | Prospecting ads,2026-06-11,2026-06-22,Social Media,48806.0,513,48,84730.75,,323280
+GU-C070,Monsoon Care | Hydrating Moisturiser | Prospecting ads,2026-06-16,2026-07-04,Social Media,51679.9,352,47,72723.37,4308,310532
+GU-C071,Monsoon Care | Vitamin C Serum | Micro influencer,2026-06-19,2026-06-30,Influencer,40905.07,365,33,60515.37,2914,261936
+GU-C072,Monsoon Care | Sunscreen SPF 50 | Macro influencer,2026-06-20,2026-06-26,Influencer,795041.09,15960,730,1210054.95,68704,7028253
+GU-C073,Monsoon Care | Sunscreen SPF 50 | Win-back email,2026-06-21,2026-06-22,Email,19369.55,354,110,148707.83,1906,85704
+GU-C074,Monsoon Care | Sunscreen SPF 50 | Mall pop-up,2026-06-22,2026-06-25,Event,313108.63,1967,194,338273.31,,
+GU-C075,Monsoon Care | Hydrating Moisturiser | Prospecting ads,2026-06-22,2026-07-14,Social Media,111460.71,884,104,163246.95,7978,712617
+GU-C076,Monsoon Care | Matte Lip Tint | Micro influencer,2026-06-28,2026-07-14,Influencer,69567.17,1024,131,209732.91,7834,445279
+GU-C077,Monsoon Care | Vitamin C Serum | Mall pop-up,2026-07-03,2026-07-06,Event,519529.86,4375,207,334581.65,,
+GU-C078,Monsoon Care | Vitamin C Serum | Newsletter,2026-07-03,2026-07-03,Email,36938.67,447,98,157072.2,2933,150095
+GU-C079,Monsoon Care | Vitamin C Serum | Prospecting ads,2026-07-04,2026-07-20,Social Media,49656.78,347,30,54659.54,3638,347313
+GU-C080,Monsoon Care | Vitamin C Serum | Prospecting ads,2026-07-07,2026-08-04,Social Media,42838.66,432,39,57012.61,3911,368697
+GU-C081,Monsoon Care | Sunscreen SPF 50 | Mall pop-up,2026-07-08,2026-07-09,Event,279855.31,2704,108,218256.0,,
+GU-C082,Monsoon Care | Hydrating Moisturiser | Newsletter,2026-07-14,2026-07-15,Email,39792.67,688,133,208719.84,3644,161676
+GU-C083,Monsoon Care | Matte Lip Tint | Macro influencer,2026-07-19,2026-08-02,Influencer,1150821.95,21525,529,791167.55,131220,12481395
+GU-C084,Monsoon Care | Matte Lip Tint | Macro influencer,2026-07-20,2026-08-08,Influencer,1140334.32,23888,693,1047327.31,93985,10554411
+GU-C085,Monsoon Care | Matte Lip Tint | Win-back email,2026-07-20,2026-07-22,Email,18703.7,253,47,73185.75,1466,75254
+GU-C086,Monsoon Care | Matte Lip Tint | Win-back email,2026-07-23,2026-07-25,Email,22510.88,460,135,163372.4,2496,116210
+GU-C087,Monsoon Care | Vitamin C Serum | Mall pop-up,2026-07-28,2026-07-30,Event,212849.7,1746,100,179497.02,,
+GU-C088,Monsoon Care | Vitamin C Serum | Prospecting ads,2026-07-29,2026-08-23,Social Media,94083.6,1090,119,182816.99,8436,
+GU-C089,Monsoon Care | Hydrating Moisturiser | Prospecting ads,2026-07-29,2026-08-09,Social Media,54680.38,366,32,50074.77,3395,347876
+GU-C090,Monsoon Care | Sunscreen SPF 50 | Newsletter,2026-07-30,2026-07-30,Email,30323.76,700,127,195835.75,3561,139263
+GU-C091,Rakhi Gifting | Hydrating Moisturiser | Micro influencer,2026-08-09,2026-08-17,Influencer,30162.4,642,56,84723.93,4062,188386
+GU-C092,Rakhi Gifting | Full Range | Micro influencer,2026-08-10,2026-08-18,Influencer,117971.8,1899,239,440032.82,12957,707008
+GU-C093,Rakhi Gifting | Hydrating Moisturiser | Prospecting ads,2026-08-12,2026-08-24,Social Media,52878.87,429,56,88888.56,4514,381827
+GU-C094,Rakhi Gifting | Hydrating Moisturiser | Prospecting ads,2026-08-14,2026-08-29,Social Media,55303.16,423,39,62536.51,,371892
+GU-C095,Rakhi Gifting | Full Range | Giveaway contest,2026-08-17,2026-08-24,Social Media,75133.41,3753,71,81152.45,15289,521070
+GU-C096,Rakhi Gifting | Sunscreen SPF 50 | Mall pop-up,2026-08-20,2026-08-21,Event,262928.85,2143,115,242632.12,,
+GU-C097,Rakhi Gifting | Full Range | Retargeting ads,2026-08-29,2026-09-13,Social Media,52793.91,646,106,137304.31,5324,216004
+GU-C098,Rakhi Gifting | Matte Lip Tint | Micro influencer,2026-08-31,2026-09-16,Influencer,45936.06,800,110,188164.5,5118,303092
+GU-C099,Back to College | Full Range | Mall pop-up,2026-09-01,2026-09-04,Event,585510.83,4141,223,413166.27,,
+GU-C100,Back to College | Vitamin C Serum | Micro influencer,2026-09-15,2026-10-02,Influencer,38228.92,600,99,142746.32,3819,313313
+GU-C101,Back to College | Matte Lip Tint | Micro influencer,2026-09-18,2026-10-03,Influencer,36345.62,543,46,75070.23,,
+GU-C102,Back to College | Hydrating Moisturiser | Giveaway contest,2026-09-20,2026-09-29,Social Media,84241.77,5026,54,57231.4,19402,629855
+GU-C103,Back to College | Vitamin C Serum | College fest sampling,2026-09-23,2026-09-25,Event,150467.61,3299,76,75143.66,,
+GU-C104,Back to College | Full Range | Giveaway contest,2026-09-24,2026-10-06,Social Media,97570.37,5654,89,96892.07,23423,774672
+GU-C105,Back to College | Full Range | Skin-care workshop,2026-09-24,2026-09-24,Event,67416.97,318,93,194932.6,,
+GU-C106,Back to College | Hydrating Moisturiser | Micro influencer,2026-09-25,2026-10-13,Influencer,69209.72,930,127,218082.99,7000,452668
+GU-C107,Back to College | Vitamin C Serum | Micro influencer,2026-09-26,2026-10-07,Influencer,81752.69,1251,187,286075.52,9342,657592
+GU-C108,Back to College | Full Range | Micro influencer,2026-09-27,2026-10-13,Influencer,26625.19,430,53,79906.36,3175,208806
+GU-C109,Festive Glow | Full Range | Macro influencer,2026-10-09,2026-10-20,Influencer,585677.92,11979,657,1035831.24,62145,7870345
+GU-C110,Festive Glow | Vitamin C Serum | Newsletter,2026-10-15,2026-10-17,Email,20172.71,463,145,209996.07,2624,78879
+GU-C111,Festive Glow | Matte Lip Tint | Newsletter,2026-10-21,2026-10-22,Email,18763.76,392,168,245023.71,1861,72500
+GU-C112,Festive Glow | Full Range | Win-back email,2026-10-23,2026-10-25,Email,12624.67,225,60,91456.93,1272,53633
+GU-C113,Festive Glow | Hydrating Moisturiser | Skin-care workshop,2026-10-24,2026-10-24,Event,114866.64,457,158,374132.76,,
+GU-C114,Festive Glow | Hydrating Moisturiser | Retargeting ads,2026-10-26,2026-11-11,Social Media,27584.63,431,95,135764.95,,139951
+GU-C115,Festive Glow | Matte Lip Tint | Newsletter,2026-10-27,2026-10-29,Email,32038.49,752,264,442584.12,4048,147972
+GU-C116,Festive Glow | Full Range | Prospecting ads,2026-10-30,2026-11-17,Social Media,144340.1,1119,192,313992.11,11038,888408
+GU-C117,Festive Glow | Vitamin C Serum | Micro influencer,2026-10-30,2026-11-05,Influencer,39527.82,432,76,102728.56,,
+GU-C118,Festive Glow | Hydrating Moisturiser | Mall pop-up,2026-10-31,2026-11-01,Event,171584.39,1261,84,142997.99,,
+GU-C119,Diwali & Wedding | Sunscreen SPF 50 | Micro influencer,2026-11-02,2026-11-12,Influencer,48915.37,693,116,158322.97,5111,325091
+GU-C120,Diwali & Wedding | Sunscreen SPF 50 | Micro influencer,2026-11-02,2026-11-16,Influencer,26454.86,526,79,130872.34,3940,
+GU-C121,Diwali & Wedding | Vitamin C Serum | Giveaway contest,2026-11-04,2026-11-14,Social Media,71875.77,2953,85,88777.52,13597,457837
+GU-C122,Diwali & Wedding | Full Range | Retargeting ads,2026-11-10,2026-11-30,Social Media,66724.38,1368,355,544311.2,,
+GU-C123,Diwali & Wedding | Hydrating Moisturiser | Retargeting ads,2026-11-11,2026-11-21,Social Media,58123.56,852,273,419551.63,5840,259344
+GU-C124,Diwali & Wedding | Full Range | Newsletter,2026-11-14,2026-11-14,Email,18890.14,354,93,138573.38,1615,78224
+GU-C125,Diwali & Wedding | Full Range | Retargeting ads,2026-11-15,2026-11-28,Social Media,78694.7,2191,584,910460.71,12099,353551
+GU-C126,Diwali & Wedding | Vitamin C Serum | Prospecting ads,2026-11-18,2026-11-30,Social Media,44510.45,381,70,113789.79,4017,301851
+GU-C127,Diwali & Wedding | Sunscreen SPF 50 | Prospecting ads,2026-11-19,2026-11-30,Social Media,177796.23,1114,125,209980.49,12859,1134777

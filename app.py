@@ -16,9 +16,12 @@ import Boxify.pages.prediction, Boxify.pages.dataset, Boxify.pages.data_quality 
 import TastyBites.pages.overview, TastyBites.pages.products, TastyBites.pages.volume  # noqa: E401,F401
 import TastyBites.pages.discounts, TastyBites.pages.pricing, TastyBites.pages.bundles  # noqa: E401,F401
 import TastyBites.pages.dataset, TastyBites.pages.data_quality  # noqa: E401,F401
+import GlowUp.pages.overview, GlowUp.pages.campaigns, GlowUp.pages.channels, GlowUp.pages.lead_quality  # noqa: E401,F401
+import GlowUp.pages.timing, GlowUp.pages.budget, GlowUp.pages.dataset, GlowUp.pages.data_quality  # noqa: E401,F401
 from FashionWave import shell as fw_shell  # noqa: E402
 from Boxify import shell as bx_shell  # noqa: E402
 from TastyBites import shell as tb_shell  # noqa: E402
+from GlowUp import shell as gu_shell  # noqa: E402
 
 import sys  # noqa: E402
 # pages registered outside the top-level pages/ folder need their layout attached explicitly
@@ -27,7 +30,7 @@ for _page in dash.page_registry.values():
         _page["layout"] = getattr(sys.modules[_page["module"]], "layout")
         _page["supplied_layout"] = _page["layout"]
 
-SHELLS = {"fashionwave": fw_shell, "boxify": bx_shell, "tastybites": tb_shell}
+SHELLS = {"fashionwave": fw_shell, "boxify": bx_shell, "tastybites": tb_shell, "glowup": gu_shell}
 
 
 def topnav():

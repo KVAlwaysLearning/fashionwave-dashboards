@@ -28,5 +28,14 @@ CASE_STUDIES = [
         "report": "/assets/reports/TastyBites_Pricing_Profitability_Report.pdf",
         "repo": "https://github.com/KVAlwaysLearning/case-studies/tree/main/TastyBites",
     },
+    {
+        "key": "glowup", "prefix": "/glowup", "package": "GlowUp", "code": "GU", "side_id": "gu-side", "bar_id": "gu-bar",
+        "name": "GlowUp", "tag": "Beauty D2C · Marketing ROI",
+        "title": "Which campaigns pay back, and where should the budget go?",
+        "summary": "A skincare startup running social, influencer, email and event campaigns. Campaign ROI, channel CPA, "
+                   "high-lead low-conversion campaigns, timing and a next-quarter budget planner.",
+        "report": "/assets/reports/GlowUp_Marketing_ROI_Report.pdf",
+        "repo": "https://github.com/KVAlwaysLearning/case-studies/tree/main/GlowUp",
+    },
 ]
 GITHUB = "https://github.com/KVAlwaysLearning/case-studies"

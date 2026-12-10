@@ -175,7 +175,7 @@ body::after {  /* drifting glow blobs */
 .hero-kicker { color: var(--neon2); text-transform: uppercase; letter-spacing: .2em; font-size: 12px; }
 .hero h1 { font-size: 54px; margin: 8px 0 10px; color: #fff; text-shadow: 0 0 14px rgba(57,255,20,.6), 0 0 40px rgba(57,255,20,.25); }
 .hero p { max-width: 700px; margin: 0 auto; color: var(--muted); font-size: 16px; line-height: 1.6; }
-.cs-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 22px; }
+.cs-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(480px, 1fr)); gap: 22px; }
 .cs-card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 22px; backdrop-filter: blur(6px);
   transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; display: flex; flex-direction: column; }
 .cs-card:hover { transform: translateY(-6px); border-color: var(--neon); box-shadow: 0 0 0 1px rgba(57,255,20,.4), 0 0 30px rgba(57,255,20,.3); }

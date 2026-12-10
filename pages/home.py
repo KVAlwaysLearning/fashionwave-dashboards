@@ -22,6 +22,11 @@ def headline(key):
         k = kpis(DF)
         return [("Revenue", inr(k["revenue"])), ("Profit margin", f"{k['margin']:.1f}%"),
                 ("Lost to discounts", inr(k["discount_given"]))]
+    if key == "glowup":
+        from GlowUp.data import DF, kpis
+        k = kpis(DF)
+        return [("Campaign spend", inr(k["spend"])), ("Overall ROI", f"{k['roi']:.0f}%"),
+                ("Cost per customer", inr(k["cpa"]))]
     return []
 
 
