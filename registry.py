@@ -37,5 +37,14 @@ CASE_STUDIES = [
         "report": "/assets/reports/GlowUp_Marketing_ROI_Report.pdf",
         "repo": "https://github.com/KVAlwaysLearning/case-studies/tree/main/GlowUp",
     },
+    {
+        "key": "toyjoy", "prefix": "/toyjoy", "package": "ToyJoy", "code": "TJ", "side_id": "tj-side", "bar_id": "tj-bar",
+        "name": "ToyJoy", "tag": "Toy retail · Inventory",
+        "title": "Too much of some toys, too little of others: how should we stock?",
+        "summary": "A toy seller with stores and an online shop, left with excess stock after the holidays and stockouts on best-sellers. "
+                   "Overstock, lost sales, seasonality, a demand forecast and a reorder-point simulator.",
+        "report": "/assets/reports/ToyJoy_Seasonal_Inventory_Report.pdf",
+        "repo": "https://github.com/KVAlwaysLearning/case-studies/tree/main/ToyJoy",
+    },
 ]
 GITHUB = "https://github.com/KVAlwaysLearning/case-studies"
