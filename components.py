@@ -83,8 +83,70 @@ def page_header(title, subtitle):
     return html.Div(className="page-header", children=[html.H1(title), html.P(subtitle)])
 
 
-def empty_figure(msg="No data for the selected filters"):
+def empty_figure(msg="No data for these filters: remove a filter chip above or click Reset all"):
     fig = go.Figure()
     fig.add_annotation(text=msg, showarrow=False, font=dict(size=14, color=MUTED))
     fig.update_xaxes(visible=False); fig.update_yaxes(visible=False)
     return style(fig)
+
+
+# ---------- cross-filtering helpers ----------
+import pandas as pd
+
+
+def parse_spec(spec):
+    """'Category:x|CustomerType:c0' -> [('Category','x'), ('CustomerType','c0')]"""
+    return [tuple(part.split(":")) for part in spec.split("|") if part]
+
+
+def norm(dim, v):
+    s = str(v)
+    return s[:10] if dim == "Month" else s
+
+
+def mark(fig, spec, xf):
+    """Fade unselected points and highlight selected months in the clicked chart."""
+    xf = xf or {}
+    active = [(dim, src, set(map(str, xf[dim]))) for dim, src in parse_spec(spec) if xf.get(dim)]
+    if not active:
+        return fig
+    for dim, src, sel in active:
+        if dim == "Month":
+            for m in sel:
+                ts = pd.Timestamp(m)
+                fig.add_vrect(x0=ts - pd.Timedelta(days=14), x1=ts + pd.Timedelta(days=14),
+                              fillcolor=NEON, opacity=0.13, line_width=0, layer="below")
+    for t in fig.data:
+        if t.type == "pie":
+            for dim, src, sel in active:
+                if src == "label":
+                    t.pull = [0.1 if str(l) in sel else 0 for l in t.labels]
+            continue
+        n = len(t.x) if t.x is not None else (len(t.y) if t.y is not None else 0)
+        if not n:
+            continue
+        op = [1.0] * n
+        for dim, src, sel in active:
+            if src in ("x", "y"):
+                vals = t.x if src == "x" else t.y
+                keys = [norm(dim, v) for v in vals]
+            elif src.startswith("c") and t.customdata is not None:
+                i = int(src[1:])
+                keys = [norm(dim, c[i] if hasattr(c, "__len__") and not isinstance(c, str) else c) for c in t.customdata]
+            else:
+                continue
+            if dim == "Month" and t.type == "scatter":
+                continue  # month shown with shaded band instead
+            op = [o * (1.0 if k in sel else 0.22) for o, k in zip(op, keys)]
+        if t.type in ("bar", "scatter"):
+            t.marker.opacity = op
+    return fig
+
+
+def xchart(fig, spec, idx, xf, width="half", height=340, legend=True):
+    """A chart whose clicks become report-level filters."""
+    fig = mark(style(fig, height, legend), spec, xf)
+    fig.update_layout(dragmode=False)
+    return html.Div(className=f"card {width} clickable", children=dcc.Graph(
+        id={"type": "xf", "idx": idx, "spec": spec}, figure=fig,
+        config={"displayModeBar": False}))

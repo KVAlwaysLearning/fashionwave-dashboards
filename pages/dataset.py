@@ -1,7 +1,7 @@
 import dash
 from dash import html, dcc, dash_table, callback, Input, Output, State
 import pandas as pd
-from data import DF, QUALITY, filtered
+from data import DF, QUALITY, filtered, apply_xf
 from components import page_header, kpi, TABLE_CELL, TABLE_HEADER, TABLE_HOVER, insight
 
 dash.register_page(__name__, path="/dataset", name="Dataset", order=6, icon="☰")
@@ -28,7 +28,7 @@ dict_rows = [{"Column": c, "Description": d, "Data type": t, "Missing (raw)": MI
 PAGE_SIZE = 15
 
 layout = html.Div([
-    page_header("Dataset", "The cleaned transaction data behind every dashboard. Filters in the sidebar apply here too."),
+    page_header("Dataset", "The cleaned transaction data behind every dashboard. Sidebar filters and chart selections apply here too."),
     html.Div(className="kpi-row", children=[
         kpi("Rows", f"{QUALITY['clean_rows']:,}"),
         kpi("Columns", "11 + 2 derived"),
@@ -62,8 +62,8 @@ layout = html.Div([
 ])
 
 
-def _view(start, end, stores, cats, sort_by):
-    d = filtered(start, end, stores, cats)
+def _view(start, end, stores, cats, sort_by, xf=None):
+    d = apply_xf(filtered(start, end, stores, cats), xf)
     if sort_by:
         d = d.sort_values(sort_by[0]["column_id"], ascending=sort_by[0]["direction"] == "asc")
     return d
@@ -71,9 +71,10 @@ def _view(start, end, stores, cats, sort_by):
 
 @callback(Output("ds-table", "data"), Output("ds-table", "page_count"), Output("ds-count", "children"),
           Input("ds-table", "page_current"), Input("ds-table", "page_size"), Input("ds-table", "sort_by"),
-          Input("f-dates", "start_date"), Input("f-dates", "end_date"), Input("f-stores", "value"), Input("f-cats", "value"))
-def page(page_current, page_size, sort_by, start, end, stores, cats):
-    d = _view(start, end, stores, cats, sort_by)
+          Input("f-dates", "start_date"), Input("f-dates", "end_date"), Input("f-stores", "value"), Input("f-cats", "value"),
+          Input("xf", "data"))
+def page(page_current, page_size, sort_by, start, end, stores, cats, xf):
+    d = _view(start, end, stores, cats, sort_by, xf)
     chunk = d.iloc[page_current * page_size:(page_current + 1) * page_size][COLUMNS].copy()
     chunk["Date"] = chunk["Date"].dt.strftime("%Y-%m-%d %H:%M")
     chunk[["Revenue", "Profit"]] = chunk[["Revenue", "Profit"]].round(2)
@@ -83,8 +84,8 @@ def page(page_current, page_size, sort_by, start, end, stores, cats):
 
 @callback(Output("ds-download", "data"), Input("ds-download-btn", "n_clicks"),
           State("f-dates", "start_date"), State("f-dates", "end_date"), State("f-stores", "value"), State("f-cats", "value"),
-          prevent_initial_call=True)
-def download(_, start, end, stores, cats):
-    d = filtered(start, end, stores, cats)[COLUMNS].copy()
+          State("xf", "data"), prevent_initial_call=True)
+def download(_, start, end, stores, cats, xf):
+    d = apply_xf(filtered(start, end, stores, cats), xf)[COLUMNS].copy()
     d[["Revenue", "Profit"]] = d[["Revenue", "Profit"]].round(2)
     return dcc.send_data_frame(d.to_csv, "fashionwave_sales_filtered.csv", index=False)

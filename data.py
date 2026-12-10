@@ -35,6 +35,17 @@ def load_data():
         labels=["No discount", "1-10%", "11-20%", "21-30%", ">30% (breach)"],
     )
     df["PolicyBreach"] = df["Discount"] > POLICY_MAX_DISCOUNT
+    df["MonthKey"] = df["Month"].dt.strftime("%Y-%m-%d")
+    # invoice-level customer segment (fixed thresholds, so it can be used as a filter)
+    inv = df.groupby("InvoiceNo").agg(rev=("Revenue", "sum"), disc=("Discount", "mean"),
+                                      ctype=("CustomerType", "first"))
+    cut = inv["rev"].quantile(0.75)
+    seg = pd.Series("Unknown", index=inv.index)
+    seg[inv["ctype"].eq("New") & (inv["disc"] < 20)] = "New full-price"
+    seg[inv["ctype"].eq("New") & (inv["disc"] >= 20)] = "Deal seekers"
+    seg[inv["ctype"].eq("Returning")] = "Loyal regular"
+    seg[inv["ctype"].eq("Returning") & (inv["rev"] >= cut)] = "Loyal high-value"
+    df["Segment"] = df["InvoiceNo"].map(seg)
     quality["clean_rows"] = len(df)
     quality["policy_breaches"] = int(df["PolicyBreach"].sum())
     return df, quality
@@ -56,6 +67,24 @@ def filtered(start=None, end=None, stores=None, categories=None):
         d = d[d["StoreID"].isin(stores)]
     if categories:
         d = d[d["Category"].isin(categories)]
+    return d
+
+
+# Cross-filter dimensions: name used in the UI -> column in DF
+DIMS = {"Month": "MonthKey", "Category": "Category", "StoreID": "StoreID", "DayType": "DayType",
+        "DayName": "DayName", "DiscountBand": "DiscountBand", "CustomerType": "CustomerType",
+        "PaymentMode": "PaymentMode", "ProductID": "ProductID", "Segment": "Segment"}
+DIM_LABELS = {"Month": "Month", "Category": "Category", "StoreID": "Store", "DayType": "Day type",
+              "DayName": "Day", "DiscountBand": "Discount", "CustomerType": "Customer",
+              "PaymentMode": "Payment", "ProductID": "Product", "Segment": "Segment"}
+
+
+def apply_xf(d, xf, exclude=()):
+    """Apply chart-click cross filters, optionally skipping some dimensions."""
+    for dim, vals in (xf or {}).items():
+        if dim in exclude or not vals or dim not in DIMS:
+            continue
+        d = d[d[DIMS[dim]].astype(str).isin([str(v) for v in vals])]
     return d
 
 

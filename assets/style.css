@@ -18,6 +18,7 @@ body::before {  /* moving perspective grid */
   background-size: 46px 46px;
   transform: perspective(700px) rotateX(58deg) translateY(0);
   animation: grid-move 9s linear infinite;
+  -webkit-mask-image: linear-gradient(to top, rgba(0,0,0,.9), transparent 70%);
   mask-image: linear-gradient(to top, rgba(0,0,0,.9), transparent 70%);
 }
 body::after {  /* drifting glow blobs */
@@ -132,3 +133,18 @@ body::after {  /* drifting glow blobs */
   .sidebar { width: 100%; height: auto; position: static; }
   .grid { grid-template-columns: 1fr; }
 }
+
+/* ===== report-level filter bar ===== */
+.xf-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: -6px 0 16px; padding: 9px 12px;
+  background: rgba(2,10,5,.75); border: 1px dashed var(--line); border-radius: 12px; min-height: 44px; }
+.xf-title { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; margin-right: 4px; }
+.chip { background: rgba(57,255,20,.12); color: var(--neon); border: 1px solid var(--neon); border-radius: 999px;
+  padding: 4px 11px; font-size: 12px; font-weight: 600; cursor: pointer; box-shadow: 0 0 8px rgba(57,255,20,.35);
+  transition: all .2s ease; font-family: inherit; }
+.chip:hover { background: var(--neon); color: #021006; }
+.chip-side { cursor: default; border-style: dashed; box-shadow: none; color: var(--text); }
+.chip-side:hover { background: rgba(57,255,20,.12); color: var(--text); }
+.chip-x { opacity: .8; }
+.reset-btn { width: 100%; margin-top: 16px; }
+.reset-btn.small { width: auto; margin: 0 0 0 auto; padding: 5px 12px; font-size: 12px; }
+.card.clickable .nsewdrag, .card.clickable .cursor-crosshair, .card.clickable .cursor-pointer { cursor: pointer !important; }
