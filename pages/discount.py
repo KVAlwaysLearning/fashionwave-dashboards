@@ -30,10 +30,10 @@ def update(start, end, stores, cats):
             f"{breach['Revenue'].sum()/d['Revenue'].sum()*100:.1f}% of sales", "bad" if len(breach) else "good"),
     ])
     f1 = px.bar(b, x="DiscountBand", y="Margin %", text_auto=".1f", title="Profit margin by discount level")
-    f1.update_traces(marker_color="#6C3FD1"); f1.update_yaxes(title=None, ticksuffix="%"); f1.update_xaxes(title=None)
+    f1.update_traces(marker_color="#39FF14"); f1.update_yaxes(title=None, ticksuffix="%"); f1.update_xaxes(title=None)
     f2 = px.bar(b, x="DiscountBand", y="Units per line", text_auto=".2f",
                 title="Units per order line by discount level (volume uplift)")
-    f2.update_traces(marker_color="#2BA59A"); f2.update_yaxes(title=None); f2.update_xaxes(title=None)
+    f2.update_traces(marker_color="#00FFA3"); f2.update_yaxes(title=None); f2.update_xaxes(title=None)
     cb = d.groupby(["Category", "DiscountBand"], observed=True).agg(R=("Revenue", "sum"), P=("Profit", "sum")).reset_index()
     cb["Margin %"] = 100 * cb["P"] / cb["R"]
     f3 = px.line(cb, x="DiscountBand", y="Margin %", color="Category", markers=True,

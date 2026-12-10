@@ -3,7 +3,7 @@ from dash import html
 from data import QUALITY, POLICY_MAX_DISCOUNT, MIN_DATE, MAX_DATE
 from components import kpi, page_header
 
-dash.register_page(__name__, path="/data-quality", name="Data & assumptions", order=99, icon="ⓘ")
+dash.register_page(__name__, path="/data-quality", name="Data & assumptions", order=7, icon="ⓘ")
 
 q = QUALITY
 layout = html.Div([

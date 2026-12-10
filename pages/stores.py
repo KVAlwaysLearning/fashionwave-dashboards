@@ -2,7 +2,7 @@ import dash
 from dash import html, callback, Input, Output, dash_table
 import plotly.express as px
 from data import filtered, avg_daily_sales
-from components import style, chart, page_header, insight, inr, empty_figure
+from components import TABLE_CELL, TABLE_HEADER, TABLE_HOVER, style, chart, page_header, insight, inr, empty_figure
 
 dash.register_page(__name__, path="/stores", name="Store performance", order=4, icon="▦")
 
@@ -27,7 +27,7 @@ def update(start, end, stores, cats):
     if stores:
         s.loc[s["StoreID"].isin(stores), "Status"] = "Selected"
     s = s.sort_values("Revenue", ascending=False)
-    colors = {"Bottom 10%": "#E0607E", "Other stores": "#B9A6EE", "Selected": "#E0A82E"}
+    colors = {"Bottom 10%": "#FF4F6D", "Other stores": "#1E9E45", "Selected": "#F5E50A"}
     f1 = px.bar(s, x="StoreID", y="Revenue", color="Status", color_discrete_map=colors, title="Sales by store")
     f1.update_yaxes(title=None, tickprefix="₹"); f1.update_xaxes(title=None, tickangle=-60)
     f2 = px.scatter(s, x="Discount", y="Margin %", size="Revenue", color="Status", hover_name="StoreID",
@@ -45,8 +45,7 @@ def update(start, end, stores, cats):
     table = html.Div(className="card half", children=[
         html.H3("Bottom 5 stores"),
         dash_table.DataTable(low.to_dict("records"), [{"name": i, "id": i} for i in low.columns],
-                             style_cell={"fontFamily": "Inter, Segoe UI, Arial", "fontSize": 13, "padding": "6px"},
-                             style_header={"backgroundColor": "#EFE9FC", "fontWeight": "600"}),
+                             style_cell=TABLE_CELL, style_header=TABLE_HEADER, style_data_conditional=TABLE_HOVER),
         html.P(f"Chain average: {avg['Invoices']:,.0f} transactions · {avg['Discount']:.1f}% discount · "
                f"{avg['Margin %']:.1f}% margin · {avg['Cash %']:.0f}% cash", className="muted"),
     ])

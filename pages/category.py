@@ -2,7 +2,7 @@ import dash
 from dash import html, callback, Input, Output, dash_table
 import plotly.express as px
 from data import filtered, margin
-from components import style, chart, page_header, insight, CATEGORY_COLORS, empty_figure, inr
+from components import TABLE_CELL, TABLE_HEADER, TABLE_HOVER, style, chart, page_header, insight, CATEGORY_COLORS, empty_figure, inr
 
 dash.register_page(__name__, path="/categories", name="Categories & products", order=1, icon="▤")
 
@@ -43,8 +43,7 @@ def update(start, end, stores, cats):
     table = html.Div(className="card half", children=[
         html.H3("Lowest-margin products"),
         dash_table.DataTable(weak.to_dict("records"), [{"name": i, "id": i} for i in weak.columns],
-                             style_cell={"fontFamily": "Inter, Segoe UI, Arial", "fontSize": 13, "padding": "6px"},
-                             style_header={"backgroundColor": "#EFE9FC", "fontWeight": "600"}),
+                             style_cell=TABLE_CELL, style_header=TABLE_HEADER, style_data_conditional=TABLE_HOVER),
     ])
     top = c.loc[c["Revenue"].idxmax()]; best = c.loc[c["Margin %"].idxmax()]; worst = c.loc[c["Margin %"].idxmin()]
     return [

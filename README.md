@@ -1,6 +1,7 @@
 # FashionWave Sales Dashboards
 
 Multi-page dashboard web app for the FashionWave retail case study (Plotly Dash, deployed on Render).
+Neon green-on-black theme with glow and hover effects and an animated particle background (`assets/background.js`).
 
 ## Dashboards (left sidebar)
 | Page | Answers |
@@ -11,6 +12,7 @@ Multi-page dashboard web app for the FashionWave retail case study (Plotly Dash,
 | Discount impact | Margin and volume by discount level; policy breaches above 30% |
 | Store performance | Underperforming stores and why (footfall, discount, margin, cash share) |
 | Customer segments | New vs returning customers and four behaviour-based segments |
+| Dataset | Browse, sort and download the cleaned data (respects filters); data dictionary |
 | Data & assumptions | Cleaning steps, definitions and assumptions |
 
 Filters for date range, store and category apply to every page.
@@ -21,7 +23,8 @@ app.py            app shell: sidebar, filters, page container
 data.py           loads and cleans the CSV, KPI formulas, filter helper
 components.py     KPI cards, chart styling, number formats
 pages/            one file per dashboard
-assets/style.css  styling
+assets/style.css  neon theme and hover effects
+assets/background.js  animated particle background
 data/fashionwave_sales.csv
 requirements.txt  Python packages
 render.yaml       Render settings
@@ -48,7 +51,7 @@ Create `pages/my_page.py` with:
 import dash
 from dash import html, callback, Input, Output
 from data import filtered
-dash.register_page(__name__, path="/my-page", name="My page", order=6, icon="★")
+dash.register_page(__name__, path="/my-page", name="My page", order=8, icon="★")
 layout = html.Div([html.Div(id="my-body")])
 
 @callback(Output("my-body", "children"),
