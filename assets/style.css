@@ -1,0 +1,52 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, "Segoe UI", Arial, sans-serif; background: #F5F3FA; color: #2B2540; }
+.shell { display: flex; min-height: 100vh; }
+.sidebar { width: 260px; flex-shrink: 0; background: #241A45; color: #E6E0F7; padding: 20px 16px;
+  position: sticky; top: 0; height: 100vh; overflow-y: auto; }
+.brand { display: flex; align-items: center; gap: 10px; margin-bottom: 24px; }
+.brand-logo { width: 38px; height: 38px; border-radius: 10px; background: #6C3FD1; color: #fff;
+  display: flex; align-items: center; justify-content: center; font-weight: 700; }
+.brand-name { font-weight: 700; font-size: 16px; color: #fff; }
+.brand-sub { font-size: 12px; color: #A99CD6; }
+.side-heading { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: #8F82C2; margin: 18px 8px 8px; }
+.nav { display: flex; flex-direction: column; gap: 2px; }
+.nav-link { color: #D9D2F2; text-decoration: none; padding: 9px 10px; border-radius: 8px; font-size: 14px; }
+.nav-link:hover { background: #33275E; color: #fff; }
+.nav-link.active { background: #6C3FD1; color: #fff; }
+.nav-icon { display: inline-block; width: 22px; text-align: center; margin-right: 6px; opacity: .9; }
+.filters label { display: block; font-size: 12px; color: #BDB2E3; margin: 12px 4px 6px; }
+.filters .Select-control, .filters .DateRangePickerInput { border-radius: 8px !important; }
+.filters .DateRangePickerInput { display: flex; align-items: center; width: 100%; background: #fff; }
+.filters .DateInput { width: 44%; }
+.filters .DateInput_input { font-size: 13px; padding: 6px 8px; color: #2B2540; font-weight: 500; }
+.filters .DateRangePickerInput_arrow { padding: 0 2px; }
+.side-foot { font-size: 11px; color: #8F82C2; margin: 24px 8px 0; }
+.content { flex: 1; padding: 24px 28px; min-width: 0; }
+.page-header h1 { font-size: 24px; margin: 0 0 4px; }
+.page-header p { margin: 0 0 18px; color: #6B6585; }
+.kpi-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-bottom: 14px; }
+.kpi { background: #fff; border-radius: 12px; padding: 14px 16px; border: 1px solid #E7E2F3; }
+.kpi-label { font-size: 12px; color: #6B6585; }
+.kpi-value { font-size: 21px; font-weight: 700; margin-top: 4px; }
+.kpi-note { font-size: 12px; color: #8A8F99; margin-top: 2px; }
+.kpi-bad { border-left: 4px solid #E0607E; }
+.kpi-good { border-left: 4px solid #2BA59A; }
+.insight { background: #EFE9FC; border: 1px solid #D9CCF7; border-radius: 10px; padding: 10px 14px; margin-bottom: 14px; font-size: 14px; }
+.insight-tag { background: #6C3FD1; color: #fff; font-size: 11px; font-weight: 600; border-radius: 6px; padding: 2px 8px; margin-right: 8px; }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.card { background: #fff; border-radius: 12px; border: 1px solid #E7E2F3; padding: 8px; min-width: 0; }
+.card h3 { font-size: 15px; margin: 8px 8px 10px; }
+.card ul { margin: 4px 0 8px; padding-left: 24px; line-height: 1.7; font-size: 14px; }
+.card.full { grid-column: 1 / -1; }
+.muted { font-size: 12px; color: #8A8F99; margin: 8px; }
+@media (max-width: 900px) {
+  .shell { flex-direction: column; }
+  .sidebar { width: 100%; height: auto; position: static; }
+  .grid { grid-template-columns: 1fr; }
+}
+/* Dash 4 date picker */
+.filters .dash-datepicker-input { color: #2B2540 !important; font-size: 13px !important; font-weight: 500; opacity: 1 !important; }
+.filters .dash-datepicker-input::placeholder { color: #8A8F99; }
+.filters .dash-dropdown, .filters .dash-dropdown * { color: #2B2540; }
+.filters .dash-dropdown input::placeholder { color: #8A8F99; }
+.dash-dropdown-content, .dash-dropdown-content * { color: #2B2540 !important; opacity: 1 !important; }
